@@ -1,0 +1,3 @@
+{ "name": "কোডপাঠ: বাংলায় Python", "short_name": "কোডপাঠ", "lang": "bn", "start_url": "./", "display": "standalone",
+  "background_color": "#ffffff", "theme_color": "#a8123e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
